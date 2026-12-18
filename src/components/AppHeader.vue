@@ -19,6 +19,7 @@
           </div>
         </div>
 
+        <RouterLink to="/reservation" class="nav-item" @click="menuOpen = false">Réserver</RouterLink>
         <RouterLink to="/avis" class="nav-item" @click="menuOpen = false">Avis</RouterLink>
         <RouterLink to="/a-propos" class="nav-item" @click="menuOpen = false">À propos</RouterLink>
         <a href="https://photos.maudrobin.fr" class="nav-item" target="_blank" rel="noopener noreferrer" @click="menuOpen = false">Photos</a>
