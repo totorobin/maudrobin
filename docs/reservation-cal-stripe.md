@@ -11,7 +11,7 @@ Visiteur → maudrobin.fr/reservation (page Vue)
          → confirmation par e-mail + rendez-vous dans ton agenda
 ```
 
-> Les écrans de Cal.com sont en anglais. Les noms de menus ci-dessous sont ceux de la documentation Cal.com ; vérifie-les dans ton interface.
+> Cal.com est disponible en plusieurs langues, dont le français. La page de réservation s'affiche dans la langue du navigateur du visiteur. Les noms de menus ci-dessous viennent de la documentation Cal.com, rédigée en anglais : ils peuvent différer de ton interface selon la langue de ton compte.
 
 ---
 
@@ -142,6 +142,7 @@ Si `VITE_CAL_LINK` est vide, la page affiche un message de repli avec ton numér
 ## Étape 8 : tester avant d'ouvrir la réservation
 
 - [ ] Le calendrier s'affiche sur `/reservation`, sur ordinateur et sur mobile.
+- [ ] Avec un navigateur réglé en français, la page de réservation s'affiche en français.
 - [ ] Le lien « Réserver » apparaît dans le menu, sur ordinateur et dans le menu mobile.
 - [ ] Le bouton « Ouvrir la réservation dans un nouvel onglet » fonctionne.
 - [ ] Une réservation réelle à petit montant (par exemple 1 €) va jusqu'au bout : e-mail de confirmation, paiement, rendez-vous dans ton agenda.
@@ -183,6 +184,7 @@ Chaque offre est un lien Cal.com distinct, donc un calendrier distinct. La page 
 - Présence d'un mode test Stripe dans Cal.com.
 - Acompte partiel natif : non documenté, un prix fixe par lien.
 - Snippet d'embed : le composant suit la logique du loader Cal.com, mais la documentation officielle n'a pas pu être lue en entier. Le lien d'embed est `identifiant/slug`. Les options `origin` (`https://app.cal.com`) et `layout: 'month_view'` sont à confirmer. Si le calendrier ne s'affiche pas, copier le snippet « inline embed » depuis Cal.com et le comparer à `src/composables/useCalInline.js`.
+- Langue des e-mails de confirmation et du tableau de bord Cal.com : non vérifiée.
 - Cal Pay, l'alternative à Stripe proposée par Cal.com, n'est pas détaillée ici.
 
 ---
